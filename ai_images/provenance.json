@@ -1,0 +1,437 @@
+{
+  "g1_01.png": {
+    "candidate": "on_g1_a_s7",
+    "group": "g1",
+    "prompt": "photo from a car windshield: a parked yellow bus on the right side of a street in Vietnam, a small child runs into the street from in front of the bus",
+    "seed": 7,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g1_02.png": {
+    "candidate": "on_g1_a_0",
+    "group": "g1",
+    "prompt": "photo from a car windshield: a parked yellow bus on the right side of a street in Vietnam, a small child runs into the street from in front of the bus",
+    "seed": 1729100,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g1_03.png": {
+    "candidate": "on_g1_a_1",
+    "group": "g1",
+    "prompt": "photo from a car windshield: a parked yellow bus on the right side of a street in Vietnam, a small child runs into the street from in front of the bus",
+    "seed": 1729101,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g1_04.png": {
+    "candidate": "on_g1_a_2",
+    "group": "g1",
+    "prompt": "photo from a car windshield: a parked yellow bus on the right side of a street in Vietnam, a small child runs into the street from in front of the bus",
+    "seed": 1729102,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g1_05.png": {
+    "candidate": "on_g1_a_3",
+    "group": "g1",
+    "prompt": "photo from a car windshield: a parked yellow bus on the right side of a street in Vietnam, a small child runs into the street from in front of the bus",
+    "seed": 1729103,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g1_06.png": {
+    "candidate": "on_g1_b_2",
+    "group": "g1",
+    "prompt": "dashcam photo, a white city bus stopped at the curb of a Hanoi residential street, a child stepping out from behind the bus, motorbikes, shophouses, overcast",
+    "seed": 1729112,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g1_07.png": {
+    "candidate": "on_g1_b_3",
+    "group": "g1",
+    "prompt": "dashcam photo, a white city bus stopped at the curb of a Hanoi residential street, a child stepping out from behind the bus, motorbikes, shophouses, overcast",
+    "seed": 1729113,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g2_01.png": {
+    "candidate": "on_g2_a_0",
+    "group": "g2",
+    "prompt": "dashcam photo at night in heavy rain, Hanoi street, a pedestrian in a raincoat crossing in front of the car, wet road reflections, red taillights of cars ahead",
+    "seed": 1729200,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g2_02.png": {
+    "candidate": "on_g2_a_1",
+    "group": "g2",
+    "prompt": "dashcam photo at night in heavy rain, Hanoi street, a pedestrian in a raincoat crossing in front of the car, wet road reflections, red taillights of cars ahead",
+    "seed": 1729201,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g2_03.png": {
+    "candidate": "on_g2_a_2",
+    "group": "g2",
+    "prompt": "dashcam photo at night in heavy rain, Hanoi street, a pedestrian in a raincoat crossing in front of the car, wet road reflections, red taillights of cars ahead",
+    "seed": 1729202,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g2_04.png": {
+    "candidate": "on_g2_a_3",
+    "group": "g2",
+    "prompt": "dashcam photo at night in heavy rain, Hanoi street, a pedestrian in a raincoat crossing in front of the car, wet road reflections, red taillights of cars ahead",
+    "seed": 1729203,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g3_01.png": {
+    "candidate": "on_g3_a_0",
+    "group": "g3",
+    "prompt": "dashcam photo, narrow alley in Vietnam in daytime, parked cars along the side, people walking, motorbikes, tube houses, tangled electric wires",
+    "seed": 1729300,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g3_02.png": {
+    "candidate": "on_g3_a_2",
+    "group": "g3",
+    "prompt": "dashcam photo, narrow alley in Vietnam in daytime, parked cars along the side, people walking, motorbikes, tube houses, tangled electric wires",
+    "seed": 1729302,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g3_03.png": {
+    "candidate": "on_g3_b_0",
+    "group": "g3",
+    "prompt": "photo from a car driving slowly in a narrow Saigon street, parked cars and a van, pedestrians and street vendors, sunny day",
+    "seed": 1729310,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g3_04.png": {
+    "candidate": "on_g3_b_1",
+    "group": "g3",
+    "prompt": "photo from a car driving slowly in a narrow Saigon street, parked cars and a van, pedestrians and street vendors, sunny day",
+    "seed": 1729311,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g3_05.png": {
+    "candidate": "on_g3_b_2",
+    "group": "g3",
+    "prompt": "photo from a car driving slowly in a narrow Saigon street, parked cars and a van, pedestrians and street vendors, sunny day",
+    "seed": 1729312,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g3_06.png": {
+    "candidate": "on_g3_b_3",
+    "group": "g3",
+    "prompt": "photo from a car driving slowly in a narrow Saigon street, parked cars and a van, pedestrians and street vendors, sunny day",
+    "seed": 1729313,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g4_01.png": {
+    "candidate": "on_g4_a_0",
+    "group": "g4",
+    "prompt": "dashcam photo, Vietnamese highway in dense fog, a bus and cars ahead with taillights on, a person standing on the roadside, low visibility",
+    "seed": 1729400,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g4_02.png": {
+    "candidate": "on_g4_a_2",
+    "group": "g4",
+    "prompt": "dashcam photo, Vietnamese highway in dense fog, a bus and cars ahead with taillights on, a person standing on the roadside, low visibility",
+    "seed": 1729402,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g4_03.png": {
+    "candidate": "on_g4_a_3",
+    "group": "g4",
+    "prompt": "dashcam photo, Vietnamese highway in dense fog, a bus and cars ahead with taillights on, a person standing on the roadside, low visibility",
+    "seed": 1729403,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g4_04.png": {
+    "candidate": "on_g4_b_0",
+    "group": "g4",
+    "prompt": "dashcam photo driving into the low sun, strong backlight glare, Vietnamese city road, a bus and cars ahead in silhouette, a pedestrian on the sidewalk",
+    "seed": 1729410,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g4_05.png": {
+    "candidate": "on_g4_b_1",
+    "group": "g4",
+    "prompt": "dashcam photo driving into the low sun, strong backlight glare, Vietnamese city road, a bus and cars ahead in silhouette, a pedestrian on the sidewalk",
+    "seed": 1729411,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g4_06.png": {
+    "candidate": "on_g4_b_2",
+    "group": "g4",
+    "prompt": "dashcam photo driving into the low sun, strong backlight glare, Vietnamese city road, a bus and cars ahead in silhouette, a pedestrian on the sidewalk",
+    "seed": 1729412,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g4_07.png": {
+    "candidate": "on_g4_b_3",
+    "group": "g4",
+    "prompt": "dashcam photo driving into the low sun, strong backlight glare, Vietnamese city road, a bus and cars ahead in silhouette, a pedestrian on the sidewalk",
+    "seed": 1729413,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g5_01.png": {
+    "candidate": "on_g5_a_0",
+    "group": "g5",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians and motorbike riders, late afternoon",
+    "seed": 1729500,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g5_02.png": {
+    "candidate": "on_g5_a_2",
+    "group": "g5",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians and motorbike riders, late afternoon",
+    "seed": 1729502,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g5_03.png": {
+    "candidate": "on_g5_a_3",
+    "group": "g5",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians and motorbike riders, late afternoon",
+    "seed": 1729503,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g5_04.png": {
+    "candidate": "on_g5_b_1",
+    "group": "g5",
+    "prompt": "photo from a car in a Ho Chi Minh City traffic jam at evening rush hour, buses and taxis ahead, people crossing between vehicles, motorbikes",
+    "seed": 1729511,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  },
+  "g5_05.png": {
+    "candidate": "on_g5_b_2",
+    "group": "g5",
+    "prompt": "photo from a car in a Ho Chi Minh City traffic jam at evening rush hour, buses and taxis ahead, people crossing between vehicles, motorbikes",
+    "seed": 1729512,
+    "model": "pollinations.ai/sana",
+    "source_size": [
+      1015,
+      580
+    ],
+    "out_size": [
+      960,
+      540
+    ]
+  }
+}
